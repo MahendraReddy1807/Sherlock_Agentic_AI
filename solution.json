@@ -1,0 +1,29 @@
+{
+  "case": "The Missing Mouse in the Auditorium",
+  "solution": {
+    "culprit": "Manoj",
+    "confidence": 85,
+    "reasoning": {
+      "observations": [
+        "Mouse disappeared between 10:05-10:15 AM from technician's desk",
+        "Four suspects were near the desk during this timeframe",
+        "Witness saw someone with blue wristband bending near desk at 10:10 AM",
+        "Only tech team members had blue wristbands",
+        "Asha rushed out at 10:09 AM to get spare HDMI cable"
+      ],
+      "elimination": {
+        "Ravi": "Event volunteer with red badge, not blue wristband - eliminated by physical evidence",
+        "Sonia": "Organizer with lanyard only, not blue wristband - eliminated by physical evidence", 
+        "Asha": "Had blue wristband but rushed out at 10:09 AM, unlikely to be at desk at 10:10 AM - eliminated by timeline"
+      },
+      "conclusion": "Manoj is the only remaining suspect who could have been at the desk at 10:10 AM with access to a blue wristband"
+    },
+    "evidence_chain": [
+      "Clue 3: Someone with blue wristband seen bending near desk at 10:10 AM",
+      "Clue 4: Only tech team members had blue wristbands",
+      "Clue 6: Asha rushed out at 10:09 AM",
+      "Process of elimination: Manoj must have had access to or borrowed a blue wristband"
+    ],
+    "critical_deduction": "Manoj, though listed as a student, must have had access to a tech team blue wristband (possibly borrowed, found, or had unofficial access) to be the person seen bending near the desk at 10:10 AM"
+  }
+}

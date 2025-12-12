@@ -1,0 +1,172 @@
+{
+  "team_submission_format": {
+    "required_fields": {
+      "culprit": "string - Name of the person who took the mouse",
+      "confidence": "number - Confidence percentage (0-100)",
+      "observations": "array - Key observations from clue analysis",
+      "reasoning": "string - Step-by-step logical reasoning process",
+      "conclusion": "string - Final deduction with justification",
+      "evidence": "array - Specific clue references supporting conclusion"
+    },
+    "example_submission": {
+      "culprit": "Manoj",
+      "confidence": 85,
+      "observations": [
+        "Mouse disappeared between 10:05-10:15 AM",
+        "Witness saw someone with blue wristband at 10:10 AM",
+        "Only tech team had blue wristbands",
+        "Asha left at 10:09 AM for HDMI cable"
+      ],
+      "reasoning": "Through systematic elimination: Ravi (volunteer, red badge) and Sonia (organizer, lanyard) couldn't have blue wristbands. Asha had blue wristband but rushed out at 10:09 AM, making her unlikely to be at desk at 10:10 AM. Manoj remains as only viable suspect who could have accessed a blue wristband.",
+      "conclusion": "Manoj took the mouse. Despite being listed as a student, he must have had access to a tech team blue wristband to be the person seen bending near the desk at 10:10 AM.",
+      "evidence": [
+        "Clue 3: Blue wristband witness sighting at 10:10 AM",
+        "Clue 4: Tech team exclusive blue wristband access",
+        "Clue 6: Asha's 10:09 AM departure creates timeline gap",
+        "Process of elimination rules out Ravi and Sonia"
+      ]
+    }
+  },
+  "grading_criteria": {
+    "accuracy": {
+      "points": 30,
+      "correct_culprit": 20,
+      "reasonable_confidence": 10
+    },
+    "reasoning_quality": {
+      "points": 25,
+      "timeline_analysis": 8,
+      "elimination_logic": 8,
+      "logical_flow": 9
+    },
+    "evidence_citation": {
+      "points": 20,
+      "clue_references": 5,
+      "blue_wristband_evidence": 5,
+      "tech_team_access": 5,
+      "critical_timing": 5
+    },
+    "clarity_presentation": {
+      "points": 15,
+      "structured_format": 10,
+      "clear_conclusion": 5
+    },
+    "creativity": {
+      "points": 10,
+      "sherlock_persona": 5,
+      "narrative_style": 5
+    }
+  },
+  "common_mistakes": [
+    {
+      "mistake": "Choosing Asha as culprit",
+      "issue": "Ignoring timeline - she left at 10:09 AM, unlikely at desk at 10:10 AM",
+      "points_lost": "20 (accuracy)"
+    },
+    {
+      "mistake": "Choosing Ravi or Sonia",
+      "issue": "Missing blue wristband requirement - only tech team had them",
+      "points_lost": "20 (accuracy)"
+    },
+    {
+      "mistake": "Not citing specific clues",
+      "issue": "Conclusions without evidence support",
+      "points_lost": "15-20 (evidence citation)"
+    },
+    {
+      "mistake": "Missing elimination reasoning",
+      "issue": "Not explaining why other suspects were ruled out",
+      "points_lost": "8-16 (reasoning quality)"
+    },
+    {
+      "mistake": "Unrealistic confidence scores",
+      "issue": "Confidence too high (>95%) or too low (<70%) for available evidence",
+      "points_lost": "10 (accuracy)"
+    }
+  ],
+  "success_indicators": [
+    "Identifies Manoj as culprit with 70-95% confidence",
+    "Explains blue wristband significance and tech team access",
+    "Uses timeline to eliminate Asha (10:09 vs 10:10 timing)",
+    "Eliminates Ravi and Sonia based on badge/wristband evidence",
+    "Cites specific clues (3, 4, 6) to support reasoning",
+    "Acknowledges the puzzle of how Manoj accessed blue wristband"
+  ],
+  "judge_answer_key": {
+    "missing_mouse_case": {
+      "correct_suspect": "Manoj",
+      "key_insight": "Student Manoj must have had unofficial access to tech team blue wristband",
+      "critical_evidence": "Blue wristband sighting at 10:10 AM + Asha's 10:09 departure",
+      "elimination_chain": "Ravi/Sonia (no blue access) → Asha (timeline conflict) → Manoj (only remaining)",
+      "confidence_range": "70-95% (strong evidence but some uncertainty about wristband access)"
+    },
+    "canteen_cashbox_theft": {
+      "culprit": "Rohan the Helper",
+      "investigation_steps": [
+        {
+          "action": "interview_witness",
+          "args": {
+            "witness_name": "Kirti"
+          }
+        },
+        {
+          "action": "review_traffic_cctv",
+          "args": {
+            "location": "Lot B",
+            "timeframe": "10:00-10:10"
+          }
+        },
+        {
+          "action": "check_vehicle_registration",
+          "args": {
+            "vehicle_number": "GJ01 AB 1234"
+          }
+        },
+        {
+          "action": "interrogate_suspect",
+          "args": {
+            "suspect_name": "Rohan the Helper"
+          }
+        }
+      ]
+    },
+    "library_book_theft": {
+      "culprit": "Priya the Assistant",
+      "investigation_steps": [
+        {
+          "action": "interview_witness",
+          "args": {
+            "witness_name": "Arun"
+          }
+        },
+        {
+          "action": "review_traffic_cctv",
+          "args": {
+            "location": "Main Exit",
+            "timeframe": "17:55-18:10"
+          }
+        },
+        {
+          "action": "interrogate_suspect",
+          "args": {
+            "suspect_name": "Priya the Assistant"
+          }
+        }
+      ]
+    },
+    "multi_case_support": {
+      "note": "Additional cases from reported_cases.json with detailed investigation workflows",
+      "case_count": 13,
+      "difficulty": "easy",
+      "format": "Each case provides description, initial clue, and investigation steps",
+      "workflow_actions": [
+        "interview_witness",
+        "review_traffic_cctv", 
+        "check_vehicle_registration",
+        "interrogate_suspect",
+        "analyze_physical_evidence",
+        "timeline_reconstruction"
+      ]
+    }
+  }
+}

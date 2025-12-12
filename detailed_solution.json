@@ -1,0 +1,24 @@
+{
+  "culprit": "Manoj",
+  "confidence": 75,
+  "observations": [
+    "Mouse disappeared between 10:05-10:15 AM from technician's desk",
+    "Four suspects were near the desk during this timeframe",
+    "Witness saw someone with blue wristband bending near desk at 10:10 AM",
+    "Only tech team members had blue wristbands",
+    "Asha rushed out at 10:09 AM to get spare HDMI cable"
+  ],
+  "reasoning": "Through systematic elimination based on physical evidence and timeline analysis:\n        \n1. PHYSICAL EVIDENCE: Blue wristband requirement eliminates Ravi (red badge) and Sonia (lanyard only)\n2. TIMELINE ANALYSIS: Asha rushed out at 10:09 AM, making her unlikely to be at desk at 10:10 AM  \n3. PROCESS OF ELIMINATION: Manoj is the only remaining suspect who could have been present at the critical time\n4. CRITICAL DEDUCTION: Manoj must have had access to a blue wristband (borrowed, found, or unofficial access)",
+  "conclusion": "Manoj took the mouse. Despite being listed as a student, he must have had access to a tech team blue wristband to be the person seen bending near the desk at 10:10 AM. This represents the most logical explanation given the available evidence.",
+  "evidence": [
+    "Clue 3: Blue wristband witness sighting at 10:10 AM",
+    "Clue 4: Tech team exclusive blue wristband access",
+    "Clue 6: Asha's 10:09 AM departure creates timeline gap",
+    "Process of elimination rules out Ravi and Sonia"
+  ],
+  "elimination_chain": {
+    "Ravi": "Volunteer with red badge - no access to blue wristband",
+    "Asha": "Rushed out at 10:09 AM - unlikely to be at desk at 10:10 AM",
+    "Sonia": "Organizer with lanyard only - no access to blue wristband"
+  }
+}

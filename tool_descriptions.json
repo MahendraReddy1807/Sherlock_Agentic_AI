@@ -1,0 +1,102 @@
+{
+  "minithon_tools": {
+    "solutions.py": {
+      "purpose": "Complete Python solution demonstrating detective analysis",
+      "usage": [
+        "python solutions.py - Run random case analysis",
+        "python solutions.py --list - List all available cases"
+      ],
+      "features": [
+        "Missing Mouse case complete analysis",
+        "Multi-case support with 13 detective scenarios", 
+        "Investigation workflow demonstrations",
+        "Sherlock-style deduction reports",
+        "Confidence scoring and evidence chains"
+      ]
+    },
+    "autograder.js": {
+      "purpose": "Automated grading system for team submissions",
+      "usage": [
+        "node autograder.js - Run grading tests",
+        "Integrate with submission system for live grading"
+      ],
+      "grading_criteria": {
+        "accuracy": "30 points - Correct culprit + confidence",
+        "reasoning": "25 points - Timeline + elimination logic", 
+        "evidence": "20 points - Clue citations",
+        "clarity": "15 points - Structure + presentation",
+        "creativity": "10 points - Sherlock persona"
+      }
+    },
+    "prediction.json": {
+      "purpose": "Submission format guide and grading rubric",
+      "contains": [
+        "Required submission fields",
+        "Example perfect submission",
+        "Detailed grading criteria",
+        "Common mistakes and penalties",
+        "Success indicators",
+        "Judge answer keys for multiple cases"
+      ]
+    },
+    "reported_cases.json": {
+      "purpose": "Database of 13 detective cases",
+      "structure": {
+        "schema_version": "1.0",
+        "cases": {
+          "easy": "13 cases with descriptions and initial clues"
+        }
+      },
+      "case_types": [
+        "College campus thefts",
+        "Temple and cultural site crimes", 
+        "Library and academic incidents",
+        "Sports venue mysteries",
+        "Neighborhood disappearances"
+      ]
+    },
+    "solution.json": {
+      "purpose": "Official answer key for Missing Mouse case",
+      "contains": [
+        "Correct culprit: Manoj",
+        "Confidence level: 85%",
+        "Complete reasoning chain",
+        "Evidence citations",
+        "Elimination logic"
+      ]
+    },
+    "test_cases.py": {
+      "purpose": "Test script for specific case solutions",
+      "usage": "python test_cases.py",
+      "tests": [
+        "Canteen cashbox theft (Rohan the Helper)",
+        "Library book theft (Priya the Assistant)"
+      ]
+    }
+  },
+  "workflow": {
+    "setup": [
+      "1. Distribute reported_cases.json to teams",
+      "2. Explain submission format using prediction.json",
+      "3. Demonstrate with solutions.py"
+    ],
+    "execution": [
+      "1. Teams build detective agents (30 minutes)",
+      "2. Submit JSON reports in required format", 
+      "3. Auto-grade with autograder.js",
+      "4. Manual review for creativity/reasoning"
+    ],
+    "judging": [
+      "1. Load solution.json for answer key",
+      "2. Use prediction.json grading criteria",
+      "3. Run autograder.js for consistency",
+      "4. Award points based on rubric"
+    ]
+  },
+  "extensions": {
+    "difficulty_levels": "Add medium/hard cases to reported_cases.json",
+    "investigation_steps": "Expand workflow actions in case solutions",
+    "multi_case_tournaments": "Teams solve multiple cases in sequence",
+    "collaborative_features": "Team-based investigation workflows"
+  }
+}
